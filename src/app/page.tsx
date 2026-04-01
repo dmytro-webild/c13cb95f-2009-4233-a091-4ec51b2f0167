@@ -138,7 +138,7 @@ export default function LandingPage() {
           name: "Alex R.",
           role: "Student",
           testimonial: "This center completely changed how I deal with my anxiety. I feel heard and understood.",
-          imageSrc: "http://img.b2bpic.net/free-photo/smiley-woman-holding-leaves-outdoors_23-2148647682.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smiley-woman-holding-leaves-outdoors_23-2148647682.jpg?_wi=1",
         },
         {
           id: "2",
@@ -166,7 +166,7 @@ export default function LandingPage() {
           name: "Sam K.",
           role: "Student",
           testimonial: "I feel so much more in control of my emotions. The workshops are incredibly practical and fun.",
-          imageSrc: "http://img.b2bpic.net/free-photo/smiley-woman-holding-leaves-outdoors_23-2148647682.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smiley-woman-holding-leaves-outdoors_23-2148647682.jpg?_wi=2",
         },
       ]}
       title="Stories of Transformation"
